@@ -8,13 +8,13 @@ This repository contains custom agents, skills, and plugins for the Antigravity 
   - `3d-modeling`: Programmatic CAD modeling with OpenSCAD, build123d, and headless Blender scripting with automated preview rendering.
   - `3d-printer`: Network discovery, telemetry, OrcaSlicer CLI slicing, preflight safety verification, and Moonraker control for Klipper 3D printers.
   - `adversarial-testing`: Methodology and patterns for stress testing, race condition detection, and challenger verification.
+  - `computer-use-linux`: Linux desktop observation and control via native Pi tools or the `computer-use-linux` MCP server (accessibility trees, screenshots, window targeting, and input synthesis).
   - `conventional-commits`: Conventional Commits 1.0.0 formatting standards and git commit review.
   - `design-review`: Rigorous 4-pass methodology and checklist for reviewing technical design documents.
   - `pr-feedback-resolver`: Automated resolution of PR review feedback and CI/CD failures via `gh` CLI.
   - `skill-creator`: Guidelines and automated evaluation harness for authoring and testing agent skills.
 - **`.agents/agents/`**: Optional custom agent profiles (`agent.json`) for specialized subagent definitions.
-- **`plugins/`**: Custom CLI/shell integration scripts.
-  - `statusline.sh`: A rich terminal statusline plugin displaying tool status, models, token counts, and sandbox states.
+- **`plugins/`**: Optional custom plugins or CLI/shell integration scripts.
 - **`scripts/`**: Automation scripts for repository setup and management.
   - `link_customizations.sh`: Script to manage installing/uninstalling customizations.
 
